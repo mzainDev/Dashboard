@@ -1,0 +1,38 @@
+export const shipments = [
+    {
+        id: "#SH001",
+        company: "Amazon",
+        category: "Electronics",
+        weight: "12 kg",
+        route: "New York → Chicago",
+        date: "20 Jun 2026",
+        status: "Delivered",
+    },
+    {
+        id: "#SH002",
+        company: "FedEx",
+        category: "Furniture",
+        weight: "25 kg",
+        route: "Dallas → Miami",
+        date: "22 Jun 2026",
+        status: "Pending",
+    },
+    {
+        id: "#SH003",
+        company: "DHL",
+        category: "Clothing",
+        weight: "8 kg",
+        route: "Boston → Seattle",
+        date: "25 Jun 2026",
+        status: "In Transit",
+    },
+    {
+        id: "#SH004",
+        company: "UPS",
+        category: "Books",
+        weight: "5 kg",
+        route: "Houston → Denver",
+        date: "27 Jun 2026",
+        status: "Delivered",
+    },
+];
